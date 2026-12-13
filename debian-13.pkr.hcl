@@ -1,5 +1,4 @@
 # Debian 13 (trixie) arm64 の Vagrant box を公式ISOから直接ビルドするテンプレート。
-# 既存 debian-13.pkr.hcl (bentoイメージ取得ベース) は変更せず、こちらは ISO ビルド専用。
 # bento プロジェクトの arm64 + VirtualBox 実績値(guest_os_type / boot_command / vboxmanage)を流用している。
 
 packer {
@@ -27,7 +26,7 @@ variable "version_major" {
 
 variable "version_minor" {
   type    = string
-  default = "7"
+  default = "8"
 }
 
 variable "version_patch" {
